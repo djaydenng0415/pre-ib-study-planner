@@ -1,16 +1,14 @@
-# React + Vite
+# Pre-IB Study Planner (Grade 10)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A distraction-free digital study planner built specifically for Grade 10 Pre-IB students transitioning into the IB Diploma Programme. Created as an IB CAS (Creativity & Service) project.
 
-Currently, two official plugins are available:
+## Features
+- **Guided Pre-IB Setup:** Configures term selection (First/Second Term), required core subjects (Chinese, English, Math), IB science/humanities elective combinations, and CAS tracking.
+- **Interactive First-Time Walkthrough:** Onboards new users with sample tasks and automatically resets to a clean workspace once finished.
+- **Separated Homework & Exam Views:** Keeps daily homework and CAS commitments separate from upcoming unit tests.
+- **Auto-Revision Chunker:** Generates 7-day, 3-day, and 1-day study checkpoints automatically for any exam.
+- **Built-in Pomodoro Timer & Weekly Reflection:** Tracks focus sessions linked to active tasks and saves weekly check-ins locally in the browser (`localStorage`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+- **Frontend:** React, Tailwind CSS, Lucide Icons
+- **Workflow & Deployment:** Visual Studio Code, GitHub
